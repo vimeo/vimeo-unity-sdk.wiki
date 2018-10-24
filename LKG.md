@@ -22,7 +22,11 @@ You can [learn more about the Looking Glass on their website](https://lookinggla
 
 ### Setting everything up
 
-To get started, make sure you have a recent version of Unity installed (we recommend `2018.2.13f1`). You will also need the [latest release of the Vimeo Unity SDK](https://github.com/vimeo/vimeo-unity-sdk/releases/latest) and the [Looking Glass HoloPlay SDK](http://static-files.lookingglassfactory.com.s3.amazonaws.com/HoloPlaySDK/HoloPlay-SDK-0.1.4.unitypackage). To install them simply create an empty Unity project and double-click the two files which would prompt an import panel - import everything from both packages.
+You need:
+- Unity (we recommend `2018.2.13f1`)
+- [The latest release of the Vimeo Unity SDK](https://github.com/vimeo/vimeo-unity-sdk/releases/latest)
+- [Looking Glass HoloPlay SDK](http://static-files.lookingglassfactory.com.s3.amazonaws.com/HoloPlaySDK/HoloPlay-SDK-0.1.4.unitypackage)
+- [Vimeo Pro subscription](https://vimeo.com/upgrade)
 
 If you have a Looking Glass display you are welcome to take a moment and run through this [extra step to set it up](https://blog.lookingglassfactory.com/the-looking-glass-a-setup-guide-1a25d1c7bbd9), if not, don't worry we are still going to create and publish the hologram.
 
@@ -52,17 +56,15 @@ Once it's created you are going to need an upload token that is tied to your Vim
 
 Insert the token you just generated for your account into the Vimeo Recorder interface
 
-[Image of the vimeo recorder interface]
-
 Once you hit the login button, you are good to go. There are currently 2 options for recording holographic video:
 1. Using Unity's built-in Media Encoder.
-1. Using [AVPro's Movie Capture](http://renderheads.com/product/av-pro-movie-capture/) (we recommend this, but note there are costs included in getting AVPro Movie Capture)
+1. Using [AVPro's Movie Capture](http://renderheads.com/product/av-pro-movie-capture/) (for higher quality capture, we recommend this)
 
-If you are using AVPro Movie Capture, set the encoder to be AVPro in the dropdown menu.
+If you are using AVPro Movie Capture, you would need to add a `Capture from Texture` component to the `VimeoRecorder` and connect it to the `VimeoRecorder` interface.
 
-Next, select `Render Texture` from the input drop-down. Upon selecting, you should see a checkbox titled *Capture Looking Glass* for capturing the holographic video output directly from the `HoloPlay Capture` GameObject you created previously. Check this box, and you should be able to record holograms of your 3D scene by simply hitting the Start Recording button on the `Vimeo Recorder` interface. Upon recording the video will automatically be uploaded to Vimeo, you can control the settings directly from the `Vimeo Recorder` interface in Unity.
+You should see a checkbox titled *Capture Holograms* for capturing the output directly from the `HoloPlay Capture` GameObject you created previously. Check this box, and you should be able to record holograms of your 3D scene by simply hitting the Start Recording button on the `Vimeo Recorder` interface. Upon recording the video will automatically be uploaded to Vimeo, you can control the settings directly from the `Vimeo Recorder` interface in Unity.
 
-[Image of the entire interface setup in the right way]
+![Setting up the Vimeo Recorder the right way](https://i.imgur.com/XOPcr7I.png)
 
 ## Submitting the holograms to our curated channel
 
