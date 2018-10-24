@@ -8,7 +8,7 @@
 
 ## What is The Looking Glass?
 
-[Looking Glass GIF]
+![Moose in the Looking Glass](https://i.imgur.com/ZIpy4Dp.gif)
 
 It’s a universal holographic display for 3D creators that allows you to interact with truly 3D worlds, without the need for VR/AR headgear. They have raised $800K+ on Kickstarter.
 
@@ -30,21 +30,23 @@ If you have a Looking Glass display you are welcome to take a moment and run thr
 
 For the purposes of this jam, we are going to create a simple scene that records a simple shape from the 3D world into the special quilt video which is published to Vimeo, and everything happens from inside Unity... cool.
 
-Start by adding a `HoloCapture` prefab into your scene from the top HoloPlay menu. 
+Start by adding a `HoloPlay Capture` prefab into your scene. Right click the hierecy view and select HoloPlay Capture. 
 
-[Image of the HoloPlay menu in Unity]
+![Creating HoloPlay Capture from the right click menu](https://i.imgur.com/eUOJxzh.png)
 
 This prefab is what captures a portion of the 3D world and slices it up to different views. We said portion right? upon adding it you should see a green box outlined in the unity scene view, everything that happens in the green box, will show in the holographic video.
 
-[Image of the editor showing the green box]
+![Looking Glass bounding box in Unity](https://i.imgur.com/SQhxUXQ.png)
 
 Add a simple shape from the `GameObject/3D Object/Cube` menu. Translate and scale it so it fits into the green box. You are now ready to capture and publish your first holographic video.
+
+![Looking Glass bounding box with a cube inside of it](https://i.imgur.com/qiRCHAU.png)
 
 ### Capturing and publishing
 
 To start capturing holographic video [you need the latest Vimeo Unity SDK imported into the project](#setting-everything-up). Right click your hierecy and select `Video/Vimeo Recorder`, this will create a new `GameObject` called the `[VimeoRecorder]`.
 
-[Image of new Vimeo Recorder in hiercy view]
+![How to create a Vimeo Recorder](https://i.imgur.com/OkE5sGH.png)
 
 Once it's created you are going to need an upload token that is tied to your Vimeo account. If you don't have one, don't worry, we made [this app that will generate one quickly](https://authy.vimeo.com/auth/vimeo).
 
@@ -56,13 +58,19 @@ Once you hit the login button, you are good to go. There are currently 2 options
 1. Using Unity's built-in Media Encoder.
 1. Using [AVPro's Movie Capture](http://renderheads.com/product/av-pro-movie-capture/) (we recomended this, but note there are costs included in getting AVPro Movie Capture)
 
-If you are using AVPro Movie Capture, set the encoder to be
+If you are using AVPro Movie Capture, set the encoder to be AVPro in the dropdown menu.
+
+Next, select `Render Texture` from the input dropdown. Upon selecting, you should see a checkbox titled *Capture Looking Glass* for capturing the holographic video output directly from the `HoloPlay Capture` GameObject you created previously. Check this box, and you should be able to record holograms of your 3D scene by simply hitting the Start Recording button on the `Vimeo Recorder` interface.
+
+[Image of the entire interface setup in the right way]
 
 ## Submitting the holograms to our curated channel
+
 You created a hologram, recorded it and published it to Vimeo, neat!
 
 **Want your hologram featured on thousands of Looking Glass displays?**
 
+![Looking Glass Picks Vimeo Channel](https://i.imgur.com/GnUOsCw.png)
+
 Easy, all you need to do, is head over to our hologram submission form and fill out the Vimeo video link and your email adress. We will review the hologram to make sure it meets our content guidelines and if so, publish it to the [Looking Glass Picks channel](https://vimeo.com/channels/thelookingglass) which will be installed on every Looking Glass that ships.
 
-[Looking Glass Picks channel screenshot]
