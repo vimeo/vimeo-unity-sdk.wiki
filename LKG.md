@@ -14,7 +14,7 @@
 
 This document describes the process of how you can create content for The Looking Glass and submit it to [our curated Vimeo channel](https://vimeo.com/channels/thelookingglass). Content from this channel will appear in The Looking Glass Vimeo application.
 
-It is a patent-pending combination of lightfield and volumetric display technologies within a single three-dimensional display system. 45 unique simultaneous views of a virtual scene are captured on a computer at 60 frames per second. These dozens of views are encoded into a video signal that is sent via HDMI to the Looking Glass. The Looking Glass optics decode the video signal into a full-color, superstereoscopic three-dimensional scene.
+The Looking Glass is a patent-pending combination of lightfield and volumetric display technologies within a single three-dimensional display system. 45 unique simultaneous views of a virtual scene are captured on a computer at 60 frames per second. These dozens of views are encoded into a video signal that is sent via HDMI to the Looking Glass. The Looking Glass optics decode the video signal into a full-color, superstereoscopic three-dimensional scene.
 
 ## Record and upload holograms to Vimeo with Unity
 
@@ -30,7 +30,7 @@ If you own a Looking Glass display you are welcome to take a moment and run thro
 
 ### Setting up your Unity scene
 
-For the purposes of this jam, we are going to create a bare bones scene that records a simple shape from the 3D world into the special video format (called a quilt) which is uploaded to your Vimeo account, and everything happens from inside Unity... cool.
+For the purposes of this jam, we are going to create a bare-bones scene that records a simple shape from the 3D world into the special video format (called a quilt) which is uploaded to your Vimeo account, and everything happens from inside Unity... cool.
 
 Start by creating a new Unity scene and importing the two SDK's mentioned earlier. Add a `HoloPlay Capture` prefab into your scene by right-clicking the hierarchy view and select HoloPlay Capture. 
 
@@ -54,10 +54,10 @@ Once it's added to your scene, select the object and you will need to sign into 
 
 Since you have both the Vimeo and HoloPlay SDK installed, you will see a checkbox called `Capture Hologram`. Check it! ✅ You are now able to record a hologram of your 3D scene. Click the `Start Recording` button. After it is finished recording the video will automatically be uploaded to your Vimeo account.
 
-<img src="https://i.imgur.com/Oos5okU.png" alt="Set up the Vimeo Recorder to capture holograms" width="400" />
+<img src="https://i.imgur.com/tjQfoCU.png" alt="Set up the Vimeo Recorder to capture holograms" width="500" />
 
 #### For higher quality recording
-The out-of-the-box Vimeo SDK uses Unity's native `MediaEncoder` to record, but we have found that it produces low quality results at times. We recommend upgrading to [AVPro's Movie Capture](http://renderheads.com/product/av-pro-movie-capture/) if you're looking for a super high quality capture.
+The out-of-the-box Vimeo SDK uses Unity's native `MediaEncoder` to record, but we have found that it produces low-quality results at times. We recommend upgrading to [AVPro's Movie Capture](http://renderheads.com/product/av-pro-movie-capture/) if you're looking for a super high-quality capture.
 
 If you are using AVPro Movie Capture, you will need to add a `Capture from Texture` component to the `VimeoRecorder` and connect it to the `VimeoRecorder` interface.
 
