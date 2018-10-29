@@ -1,3 +1,4 @@
+
 ### Table of contents:
 1. [What is The Looking Glass?](#the-looking-glass--vimeo)
 1. [Record and upload holograms to Vimeo with Unity](#record-and-publish-holograms-to-vimeo-with-unity)
