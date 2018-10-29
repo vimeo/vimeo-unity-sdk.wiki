@@ -1,11 +1,11 @@
 
 ### Table of contents:
 1. [What is The Looking Glass?](#the-looking-glass--vimeo)
-1. [Record and upload holograms to Vimeo with Unity](#record-and-publish-holograms-to-vimeo-with-unity)
+1. [Record and upload holograms to Vimeo with Unity](#record-and-upload-holograms-to-vimeo-with-unity)
     1. [Installation](#installation)
-    1. [Setting up Unity](#setting-up-unity)
+    1. [Setting up Unity](#setting-up-your-unity-scene)
     1. [Recording and uploading](#recording-and-uploading)
-1. [Submit your holograms to Vimeo](#submit-your-holograms-to-vimeo)
+1. [Submit your holograms to Vimeo](#submitting-your-holograms-to-vimeo)
 
 ## The Looking Glass & Vimeo
 
@@ -62,9 +62,11 @@ The out-of-the-box Vimeo SDK uses Unity's native `MediaEncoder` to record, but w
 
 If you are using AVPro Movie Capture, you will need to add a `Capture from Texture` component to the `VimeoRecorder` and connect it to the `VimeoRecorder` interface.
 
-## Submitting the holograms to our curated channel
+## Submitting your holograms to Vimeo
 ![Looking Glass Picks Vimeo Channel](https://i.imgur.com/GnUOsCw.png)
 
 You created a hologram, recorded it and uploaded it to Vimeo. Neat!
 
 Want to be featured in the upcoming Vimeo Looking Glass app? All you need to do is submit your holographic Vimeo video. We will review the content to make sure it meets our content guidelines and if so, add it to the [Looking Glass Picks channel](https://vimeo.com/channels/thelookingglass). If added, your content will appear in the official Vimeo app on The Looking Glass.
+
+### **[> Submit to The Looking Glass Vimeo Channel <](https://docs.google.com/forms/d/e/1FAIpQLSdk8XZCmdz3TWRuVs9m-TVyfhq7Vg3Uh2ACWXBZJoxhoSs9RQ/viewform)**
