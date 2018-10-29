@@ -9,7 +9,7 @@
 
 ## The Looking Glass & Vimeo
 
-![Moose in the Looking Glass](https://i.imgur.com/ZIpy4Dp.gif)
+![Moose in the Looking Glass](https://i.imgur.com/zIA1kcF.png)
 
 [The Looking GLass](https://lookingglassfactory.com/) a universal holographic display for 3D creators that allows you to interact with truly 3D worlds, without the need for VR/AR headgear. 
 
