@@ -25,8 +25,9 @@ With Depthkit, you can create vivid experiences for VR, AR, and any immersive me
 In order to stream volumetric video from Vimeo 🕺  you will need the following:
 - [Unity](https://unity3d.com/) (2017 or later. Unity 2018 is strongly recommended)
 - [Vimeo Unity SDK](https://github.com/vimeo/vimeo-unity-sdk/releases/latest) (version `0.9.4` or higher)
-- [Depthkit Unity SDK](https://docs.depthkit.tv/docs/importing-the-package)
+- [Depthkit Unity SDK](https://docs.depthkit.tv/docs/importing-the-package) (version `0.2.5`)
 - [A registered Vimeo Pro or Business account](https://vimeo.com/upgrade)
+- (**Optional**) [AVPro Video](http://renderheads.com/product/avpro-video/) (version `1.9.5`)
 
 ## Capture and upload to Vimeo
 To get started you would need a Depthkit volumetric video and metadata file. Head over to [Depthkit](https://depthkit.tv) to learn more about how to capture or use our sample asset. Once you have that, head over to [Vimeo](https://vimeo.com/upload) and upload your volumetric video.
