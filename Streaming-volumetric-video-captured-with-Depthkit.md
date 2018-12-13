@@ -14,7 +14,7 @@
 
 ![Moose in Unity](https://i.imgur.com/78LKmYw.png)
 
-[Depthkit](https://depthkit.tv) is a next-generation creative toolset for Volumetric Filmmaking. 
+[Depthkit](https://depthkit.tv) is a next-generation creative toolset for [volumetric filmmaking](https://medium.com/volumetric-filmmaking/the-brief-history-of-volumetric-filmmaking-32b3569c6831). 
 
 This document describes the process of how you can upload your volumetric video, shot with Depthkit to Vimeo and stream it directly into a Unity app.
 
